@@ -106,6 +106,8 @@ client.py
 
 <img width="1107" height="321" alt="image" src="https://github.com/user-attachments/assets/8b89dfd8-02bf-48db-8cda-eb10cfef03ba" />
 
+<img width="1083" height="285" alt="image" src="https://github.com/user-attachments/assets/d528850d-9588-4980-8dd8-98f58c2bfb3e" />
+
 server.py
 
 <img width="1103" height="292" alt="image" src="https://github.com/user-attachments/assets/6993bf7e-b7e4-407c-8676-6df04da8ba48" />
